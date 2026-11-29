@@ -1,5 +1,5 @@
 /* =========================================================
-   CIS222 / CIS282 Individual Assignment - e-Portfolio
+   CIS222 Individual Assignment - e-Portfolio
    "Nelson's Files" - shared JavaScript for every page
    ========================================================= */
 

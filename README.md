@@ -1,6 +1,6 @@
 # Nelson's Files – e-Portfolio
 
-Individual assignment for **CIS222 Web Design and Development / CIS282 Web Development and Security** (Saint Francis University).
+Individual assignment for **CIS222 Web Design and Development** (Saint Francis University).
 
 A personal e-portfolio website designed like an archive: every page is a coloured folder with paper sheets, index cards, sticky notes and stamps, made with HTML, CSS and JavaScript only.
 
